@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains my Python Object-Oriented Programming (OOP) internship module. It focuses on understanding core OOP principles and applying them through practical Python exercises.
+This repository contains my Python Object-Oriented Programming (OOP) module. It focuses on understanding core OOP principles and applying them through practical Python exercises.
 
 The module explores how to design reusable, maintainable, and modular Python applications using classes, inheritance, abstraction, polymorphism, decorators, and exception handling.
 
